@@ -1,0 +1,381 @@
+{
+  "heading": "G9_Evaluating and Writing Formulae",
+  "topics": [
+    {
+      "heading": "Evaluating and Writing Formulae",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "The formula for the perimeter of a rectangle is P = 2l + 2w. Evaluate the formula to find the perimeter P when the length l = 15 cm and the width w = 8 cm."
+    ],
+    "options": [
+      "23 cm",
+      "46 cm",
+      "120 cm",
+      "60 cm"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "The volume of a cylinder is given by the formula V = πr²h. Find the volume when the radius r = 4 cm and the height h = 5 cm. (Use π = 3.14).<br>The volume V is ______.2 cm³."
+    ],
+    "input": [""],
+    "answer": ["251"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "A local electrician charges a fixed call-out fee of $75, plus $50 for every hour worked. Write a formula for the total cost, C, in terms of the number of hours worked, h."
+    ],
+    "options": [
+      "C = 75h + 50",
+      "C = 125h",
+      "C = 75 + 50h",
+      "C = (75 + 50)h"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A farmer has a farm containing 's' sheep and 'c' chickens. Write a formula for the total number of legs, L, on the farm.<br>L = ______s + ______c"
+    ],
+    "input": ["", ""],
+    "answer": ["4", "2"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Evaluate the quadratic formula y = 3x² - 4x + 2 when x = -3."
+    ],
+    "options": [
+      "y = 17",
+      "y = 41",
+      "y = 11",
+      "y = -11"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "The formula to convert a temperature from Celsius (C) to Fahrenheit (F) is F = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "9C",
+          "denominator": "5"
+        }
+      },
+      " + 32. Evaluate this formula to find the Fahrenheit temperature when C = 35."
+    ],
+    "options": [
+      "F = 95",
+      "F = 67",
+      "F = 103",
+      "F = 85"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The hypotenuse 'c' of a right-angled triangle can be found using the formula c = ",
+      { "root": { "value": "a² + b²" } },
+      ". Evaluate 'c' when a = 5 and b = 12.<br>c = ______"
+    ],
+    "input": [""],
+    "answer": ["13"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A bicycle rental company charges a fixed daily fee of $F, plus a charge of $r for every kilometre travelled. Write a formula for the total cost, C, of hiring a bicycle for 5 days and travelling 'd' kilometres."
+    ],
+    "options": [
+      "C = 5F + rd",
+      "C = 5F + 5r",
+      "C = F + 5rd",
+      "C = 5(F + rd)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "You are buying stationery at the campus store. You purchase 5 notebooks at $n each and 2 pens at $p each. You hand the cashier a $100 note. Write a formula for the amount of change, C, you should receive."
+    ],
+    "options": [
+      "C = 100 + 5n + 2p",
+      "C = 100 - 5n - 2p",
+      "C = 100 - (5n - 2p)",
+      "C = 5n + 2p - 100"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A rectangular swimming pool is exactly 8 metres longer than its width. If the width of the pool is represented by 'w', write a simplified formula for the perimeter, P, of the pool.<br>P = ______w + ______"
+    ],
+    "input": ["", ""],
+    "answer": ["4", "16"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Population density (D) is calculated by dividing the total population (p) of a city by the square of its radius in kilometres (r). Write the algebraic formula for the population density."
+    ],
+    "options": [
+      [
+        "D = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "p",
+            "denominator": "2r"
+          }
+        }
+      ],
+      [
+        "D = (",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "p",
+            "denominator": "r"
+          }
+        },
+        ")<sup>2</sup>"
+      ],
+      [
+        "D = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "p",
+            "denominator": "r²"
+          }
+        }
+      ],
+      [
+        "D = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "p²",
+            "denominator": "r"
+          }
+        }
+      ]
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Evaluate the area of a trapezium using the formula A = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "h(a + b)",
+          "denominator": "2"
+        }
+      },
+      ". Find A when the parallel sides are a = 7 cm and b = 13 cm, and the perpendicular height is h = 6 cm.<br>The area A is ______ cm²."
+    ],
+    "input": [""],
+    "answer": ["60"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The general equation of a straight line is given by the formula y = mx + c. Find the value of 'm' when y = 17, x = 4, and c = 1."
+    ],
+    "options": [
+      "m = 4",
+      "m = 5",
+      "m = 6",
+      "m = 16"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Four colleagues go out to lunch. The total cost of the food is $C. They are charged a combined delivery fee of $D. If they split the entire bill (food plus delivery fee) equally among the four of them, write a formula for the amount, P, that each person must pay."
+    ],
+    "options": [
+      [
+        "P = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "C + D",
+            "denominator": "4"
+          }
+        }
+      ],
+      [
+        "P = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "C",
+            "denominator": "4"
+          }
+        },
+        " + D"
+      ],
+      [
+        "P = C + ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "D",
+            "denominator": "4"
+          }
+        }
+      ],
+      "P = 4(C + D)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "At a tech startup, the number of developers is four times the number of designers. There are also 5 managers working there. If 'd' represents the number of designers, write a formula for the total number of employees, E (designers, developers, and managers), at the startup."
+    ],
+    "options": [
+      "E = d + 4 + 5",
+      "E = 5d + 5",
+      "E = 4d + 5",
+      "E = 5d + 4"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Evaluate the physics formula for distance travelled: s = ut + 0.5at². Find the distance 's' when the initial velocity u = 0, the acceleration a = 8, and the time t = 5.<br>s = ______"
+    ],
+    "input": [""],
+    "answer": ["100"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "The cost, C, in dollars, of hiring a heavy-duty van is given by the formula C = 50 + 20d + 2k, where 'd' is the number of days hired and 'k' is the number of kilometres driven. If a business hires the van for 3 days and the total bill comes to $250, how many kilometres did they drive?"
+    ],
+    "options": [
+      "35 km",
+      "50 km",
+      "70 km",
+      "100 km"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "The profit, P, in dollars, made from selling tickets to a school play is given by the formula P = 12t - 960, where 't' represents the number of tickets sold. How many tickets must be sold in order to break even (meaning no profit is made, but no money is lost)?<br>Exactly ______ tickets must be sold."
+    ],
+    "input": [""],
+    "answer": ["80"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "In a conference room, the number of seats along the two long sides of a rectangular table is equal to the length of the table 'L' (in metres) multiplied by 4. Three additional people can always sit at the head of the table (only one end is open). Write a formula for the total number of people, N, who can sit at a table of length L metres."
+    ],
+    "options": [
+      "N = 4L + 3",
+      "N = 8L + 3",
+      "N = 3L + 4",
+      "N = 4(L + 3)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Write a formula for the perimeter, P, of an L-shaped patio. The longest vertical side on the left is 15 metres, and the longest horizontal side at the bottom is 'w' metres. All corners meet at right angles.<br>(Hint: The perimeter of a standard right-angled L-shape is exactly equal to the perimeter of the full rectangle that would enclose it).<br>P = 2w + ______"
+    ],
+    "input": [""],
+    "answer": ["30"]
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "A rectangular shipping crate has a fixed height of 3 cm. Its width is 'x' cm and its length is (x + 6) cm. The total volume of the crate is 216 cm³. By using the volume formula V = length × width × height, which of the following simplified quadratic equations correctly represents this situation?"
+    ],
+    "options": [
+      "x² + 6x - 216 = 0",
+      "x² + 6x - 72 = 0",
+      "3x² + 18x + 216 = 0",
+      "x² + 12x - 72 = 0"
+    ],
+    "answer": 1
+  },
+  {
+  "questionNo": 22,
+  "question": [
+    "The surface area, S, of a specific structure is given by the simplified formula S = 5y². Rearrange this formula to make 'y' the subject (assuming y represents a physical, positive length)."
+  ],
+  "options": [
+    [
+      "y = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": [{ "root": { "value": "S" } }],
+          "denominator": "5"
+        }
+      }
+    ],
+    [
+      "y = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "S",
+          "denominator": [{ "root": { "value": "5" } }]
+        }
+      }
+    ],
+    [
+      "y = ",
+      {
+        "root": {
+          "fraction": {
+            "whole": "",
+            "numerator": "S",
+            "denominator": "5"
+          }
+        }
+      }
+    ],
+    [
+      "y = (",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "S",
+          "denominator": "5"
+        }
+      },
+      ")<sup>2</sup>"
+    ]
+  ],
+  "answer": 2
+}
+]
+
+
+    }
+  ]
+}
